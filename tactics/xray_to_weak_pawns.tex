@@ -1,0 +1,93 @@
+\section{X-Ray to Weak Pawns}
+
+\newpage
+
+\lpuzzlecnt
+\newchessgame[id=problem,
+setwhite={pa2,pb2,pe2,pf2,pg3,ph2,kg1,qc2,bc1,ra1,rd7,bc6},
+addblack={ph7,pg7,pf4,pb7,pa6,kg8,qb6,rf8,bg4,be7},
+storefen=problem,
+moveid=1b,
+showmover=true]
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,inverse]
+\caption*{Fig.\thefigurecnt\\ Puzzle \thepuzzlecnt \\ Black to move}
+\end{figure}
+
+\newpage
+
+\newchessgame[id=solution,
+setwhite={pa2,pb2,pe2,pf2,pg3,ph2,kg1,qc2,bc1,ra1,rd7,bc6},
+addblack={ph7,pg7,pf4,pb7,pa6,kg8,qb6,rf8,bg4,be7},
+storefen=solutionfen,
+moveid=1b,
+showmover=true]
+\mainline{1... fxg3\xskakset{tag=A}}
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,inverse]
+\caption*{Fig.\thefigurecnt\\Solution to puzzle \thepuzzlecnt: 1... fxg3}
+\end{figure}
+
+White has several replies (a) 2.Be3, (B) 2.Kh1, (c) 2.Qc4+ and (d) 2.Qb3+
+
+(a) \newchessgame[id=variationA,
+setwhite={pa2,pb2,pe2,pf2,ph2,kg1,qc2,bc1,ra1,rd7,bc6},
+addblack={ph7,pg7,pg3,pb7,pa6,kg8,qb6,rf8,bg4,be7},
+storefen=var1,
+moveid=2w,
+showmover=true]
+\mainline{2. Be3 gxf2+ 3. Kg2 Bh3+ 4.Kxh3 Qxe3+ 5. Bf3 Rxf3+ 6. Kg2 f1=Q+ 
+7. Rxf1 Rxf1 8.Kxf1 Qh3+ 9.Kf2 Qxd7}
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,inverse]
+\caption*{Fig.\thefigurecnt}
+\end{figure}
+
+(b) \newchessgame[id=variationB,
+setwhite={pa2,pb2,pe2,pf2,ph2,kg1,qc2,bc1,ra1,rd7,bc6},
+addblack={ph7,pg7,pg3,pb7,pa6,kg8,qb6,rf8,bg4,be7},
+storefen=var1,
+moveid=2w,
+showmover=true]
+\mainline{2.Kh1 gxf2 3.Qc4+ Kh8 4.Bf4 Rxf4 5.Qxf4 Qxc6+ 6.e4 Bxd7+}
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,inverse]
+\caption*{Fig.\thefigurecnt}
+\end{figure}
+
+(c) \newchessgame[id=variationC,
+setwhite={pa2,pb2,pe2,pf2,ph2,kg1,qc2,bc1,ra1,rd7,bc6},
+addblack={ph7,pg7,pg3,pb7,pa6,kg8,qb6,rf8,bg4,be7},
+storefen=var1,
+moveid=2w,
+showmover=true]
+\mainline{2.Qc4+ Kh8 3.Be3 gxf2+ 4.Kg2 Bh3+ 5.Kxh3 Qxe3+ 6.Bf3 Rxf3+ 7.Kg2 f1=Q+
+8. Rxf1 Rxf1 9.Kf1 Qh3+}
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,inverse]
+\caption*{Fig.\thefigurecnt}
+\end{figure}
+
+(d) \newchessgame[id=variationC,
+setwhite={pa2,pb2,pe2,pf2,ph2,kg1,qc2,bc1,ra1,rd7,bc6},
+addblack={ph7,pg7,pg3,pb7,pa6,kg8,qb6,rf8,bg4,be7},
+storefen=var1,
+moveid=2w,
+showmover=true]
+\mainline{2.Qb3+ Qxb3+ 3. hxg3 Qf7 }
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,inverse]
+\caption*{Fig.\thefigurecnt}
+\end{figure}
